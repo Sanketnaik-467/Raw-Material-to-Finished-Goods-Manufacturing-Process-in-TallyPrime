@@ -25,7 +25,7 @@ The practical exercise focuses on material consumption, manufacturing journal en
 | Welding Rods | 0.5 KG | 10 KG |
 
 ### Ledger
-<img src="https://github.com/Sanketnaik-467/Raw-Material-to-Finished-Goods-Manufacturing-Process-in-TallyPrime/blob/1a0ed3a9254a2e9b704ea7aab817cf4db1afd585/Manufacturing%20Journal.png" alt="Image Description" width="700">
+<img src="https://github.com/Sanketnaik-467/Raw-Material-to-Finished-Goods-Manufacturing-Process-in-TallyPrime/blob/1a0ed3a9254a2e9b704ea7aab817cf4db1afd585/Manufacturing%20Journal.png" alt="Image Description" width="900">
 
 ## Scrap Management
 
